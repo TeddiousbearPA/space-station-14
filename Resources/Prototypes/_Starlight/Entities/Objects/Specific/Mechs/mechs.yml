@@ -618,6 +618,11 @@
       enabled: false
     - type: Prying
       pryPowered: true
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
+
 
 - type: entity
   id: MechGygaxSyndieBattery
@@ -698,6 +703,11 @@
       enabled: false
     - type: Prying
       pryPowered: true
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
+
 
 - type: entity
   id: MechMaulerSyndieBattery
