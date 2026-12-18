@@ -19,3 +19,11 @@
     maxAngle: 14
     angleIncrease: 1
     angleDecay: 14
+
+- type: !PartialOnly entity
+  id: WeaponLightMachineGunL6
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate

@@ -32,3 +32,11 @@
     maxAngle: 24
     angleIncrease: 5
     angleDecay: 10
+
+- type: entity
+  id: WeaponShotgunMinotaur
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate

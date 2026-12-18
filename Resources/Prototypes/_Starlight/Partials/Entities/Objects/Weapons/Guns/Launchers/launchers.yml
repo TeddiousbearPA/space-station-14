@@ -24,6 +24,11 @@
 - type: !PartialOnly entity
   id: WeaponLauncherChinaLake
   description: A pump-action grenade launcher commonly used by the infamous Nuclear Operatives. PLOOP!
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: WeaponLauncherHydra

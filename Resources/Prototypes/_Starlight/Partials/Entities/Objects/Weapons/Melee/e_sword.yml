@@ -35,6 +35,18 @@
       path: /Audio/_Starlight/Medical/Surgery/cautery1.ogg
     endSound:
       path: /Audio/_Starlight/Medical/Surgery/cautery2.ogg
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
+
+- type: !PartialOnly entity
+  id: EnergySwordDouble
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: EnergyDagger

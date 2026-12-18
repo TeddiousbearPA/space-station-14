@@ -153,6 +153,26 @@
         whitelist:
           tags:
           - MagazineLightRifleBox
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
+
+- type: !PartialOnly entity
+  id: BorgModuleC20r
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
+
+- type: !PartialOnly entity
+  id: BorgModuleEsword
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: MothershipModule

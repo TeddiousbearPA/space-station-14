@@ -33,6 +33,10 @@
     angleIncrease: 6
     angleDecay: 8
     spread: 5
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: WeaponPistolFlintlock

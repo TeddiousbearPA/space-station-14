@@ -25,6 +25,18 @@
     maxAngleDivider: 3.75
     minAngle: 0
     maxAngle: 0
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
+
+- type: !PartialOnly entity
+  id: WeaponRiflePitbull
+  components:
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: WeaponRifleAk

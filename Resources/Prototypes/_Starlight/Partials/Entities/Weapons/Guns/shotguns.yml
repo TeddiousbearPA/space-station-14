@@ -32,4 +32,7 @@
   - type: Gun
     soundGunshot:
       path: /Audio/_Starlight/Weapons/Guns/Gunshots/gun_shotgun_automatic.ogg
-
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate

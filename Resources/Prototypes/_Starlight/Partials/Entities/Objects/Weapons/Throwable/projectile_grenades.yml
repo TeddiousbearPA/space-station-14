@@ -6,3 +6,19 @@
     - GrenadeShrapnel
   components:
   - type: EorgPreventTrigger
+
+- type: !PartialOnly entity
+  id: SyndieMiniBomb
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate
+
+- type: !PartialOnly entity
+  id: ClusterGrenade
+  components:
+    - type: Contraband
+      severity: !Remove
+      tier: Tier4
+      contrabandType: Syndicate

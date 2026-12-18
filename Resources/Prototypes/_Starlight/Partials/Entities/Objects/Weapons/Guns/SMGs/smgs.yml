@@ -41,6 +41,10 @@
     minAngleDivider: 3.3
     maxAngleDivider: 2.8
     angleIncreaseDivider: 3.3
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: WeaponSubMachineGunC20rROW
@@ -50,6 +54,10 @@
     angleIncrease: 1
     angleDecay: 12
     maxAngle: 12
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
 
 - type: !PartialOnly entity
   id: WeaponSubMachineGunDrozd

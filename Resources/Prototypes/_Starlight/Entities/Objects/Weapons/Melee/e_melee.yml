@@ -72,6 +72,10 @@
       path: /Audio/Weapons/ebladeoff.ogg
       params:
         pitch: 0.8
+  - type: Contraband
+    severity: !Remove
+    tier: Tier4
+    contrabandType: Syndicate
 
 - type: entity
   id: EnergySwordBanana
